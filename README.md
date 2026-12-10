@@ -1,6 +1,6 @@
 # Hi, I'm Shantanu Rathore — also Shan 👋
 
-I'm **Manager of BI & Analytics at a PE-backed multi-site healthcare company** in Houston, TX. I run a team of six analysts and partner with operations, finance, and clinical leadership to turn raw operational and clinical data into the metrics that actually run the business.
+I'm **Manager of BI & Analytics at a PE-backed multi-site healthcare company** in Houston, TX. I run a team of six analysts and partner with operations, finance, marketing and clinical leadership to turn raw operational and clinical data into the metrics that actually run the business.
 
 I started in software engineering, picked up an MBA along the way, and have spent the last decade working at the intersection of data engineering, analytics, and applied ML. My focus today sits in three places:
 
